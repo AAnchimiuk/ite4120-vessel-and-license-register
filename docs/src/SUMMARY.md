@@ -15,3 +15,4 @@
 - [Specification · VESSELS.01](specifications/VESSELS.01-vessel-register.md)
 - [Work diary · Aleksander Anchimiuk](diaries/aleksander-anchimiuk.md)
 - [Work diary · Olga Maiorova](diaries/olga-maiorova.md)
+- [Work diary · Rocío del Castillo](diaries/rocio-del-castillo.md)
